@@ -238,3 +238,80 @@ section#home button:last-of-type a:hover {
     text-align: center;
   }
 } */
+
+html{ 
+  scroll-behavior: smooth;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 5%;
+  background-color: #0f172a;
+  color: #ffc400;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.main-head h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.main-head a {
+  color: #e7af47;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* Hide hamburger icon on desktop */
+/* .menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* Mobile layout */
+/* @media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  } */ */
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #0f172a;
+    padding: 20px 5%;
+    box-sizing: border-box;
+    gap: 16px;
+    border-top: 1px solid #1e293b;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}

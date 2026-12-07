@@ -8,7 +8,7 @@
    ========================================== */
 
 /* 1. CSS Variables & Reset */
-/* :root {
+ :root {
   --bg-dark: #0d0f12;
   --bg-card: rgba(20, 24, 30, 0.7);
   --gold-gradient: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA771C 100%);
@@ -31,10 +31,10 @@ body {
   font-family: var(--font-main);
   line-height: 1.6;
   overflow-x: hidden;
-} */
+}
 
 /* 2. Header & Navigation */
-/* header {
+header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -89,7 +89,7 @@ body {
 
 .nav-links a:hover::after {
   width: 100%;
-} */
+}
 
 /* 3. Hero Section Styles */
 /* HTML Note: section tag par id="home" use karein (class="#home" ke bajaye) */
@@ -206,7 +206,7 @@ section#home button:last-of-type a:hover {
 } */
 
 /* Responsive Styling (Mobile Devices) */
-/* @media (max-width: 768px) {
+@media (max-width: 768px) {
   header {
     flex-direction: column;
     gap: 15px;
@@ -219,7 +219,7 @@ section#home button:last-of-type a:hover {
     gap: 12px;
   }
 
-  section#home h1 {
+/*  section#home h1 {
     font-size: 2.2rem;
   }
 
@@ -289,13 +289,13 @@ header {
   color: #ffffff;
   font-size: 1.8rem;
   cursor: pointer;
-}
+} */
 
-/* Mobile layout */
-/* @media (max-width: 768px) {
+ /* Mobile layout */
+  /* @media (max-width: 768px) {
   .menu-toggle {
     display: block;
-  } */ */
+  } 
 
   .nav-links {
     display: none;
@@ -313,5 +313,68 @@ header {
 
   .nav-links.active {
     display: flex;
-  }
+  } */
+
+/* Footer Styling */
+footer {
+  background: #07080a;
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+  padding: 50px 8% 20px;
+  margin-top: 40px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.brand-col h2 {
+  font-size: 1.3rem;
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tagline {
+  color: var(--text-muted);
+  font-style: italic;
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+
+.est-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border: 1px solid var(--gold-solid);
+  color: var(--gold-solid);
+  font-size: 0.75rem;
+  border-radius: 4px;
+}
+
+.footer-col h4 {
+  color: #FFFFFF;
+  margin-bottom: 15px;
+}
+
+.footer-col a {
+  display: block;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.footer-col a:hover {
+  color: var(--gold-solid);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--text-muted);
+  font-size: 0.85rem;
 }
